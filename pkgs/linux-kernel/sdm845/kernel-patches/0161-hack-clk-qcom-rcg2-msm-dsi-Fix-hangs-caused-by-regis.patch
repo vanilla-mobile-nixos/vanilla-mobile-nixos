@@ -91,6 +91,3 @@ index 565d425f88b8..6bc886b0abcb 100644
  	dsi_ctrl_disable(msm_host);
  
  	pinctrl_pm_select_sleep_state(&msm_host->pdev->dev);
--- 
-2.53.0
-

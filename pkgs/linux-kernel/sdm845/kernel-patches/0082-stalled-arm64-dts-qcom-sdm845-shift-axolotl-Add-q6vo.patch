@@ -28,6 +28,3 @@ index 9eae07cb7e91..38c7fa966324 100644
  &qup_uart9_rx {
  	drive-strength = <2>;
  	bias-pull-up;
--- 
-2.53.0
-

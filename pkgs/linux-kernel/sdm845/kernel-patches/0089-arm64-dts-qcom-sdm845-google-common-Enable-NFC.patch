@@ -59,6 +59,3 @@ index 693006685776..b2dc0327dff8 100644
  	touchscreen_reset: ts-reset-state {
  		pins = "gpio99";
  		function = "gpio";
--- 
-2.53.0
-

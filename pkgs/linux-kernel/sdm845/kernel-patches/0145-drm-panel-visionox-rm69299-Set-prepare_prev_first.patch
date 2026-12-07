@@ -25,6 +25,3 @@ index f1430370ff94..b149bca05421 100644
  	ret = mipi_dsi_attach(dsi);
  	if (ret < 0) {
  		dev_err(dev, "dsi attach failed ret = %d\n", ret);
--- 
-2.53.0
-

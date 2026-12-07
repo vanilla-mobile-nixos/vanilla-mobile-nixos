@@ -1606,6 +1606,3 @@ index 000000000000..21d5398784bf
 +MODULE_AUTHOR("Chen, Jason");
 +MODULE_DESCRIPTION("Sony IMX376 sensor driver");
 +MODULE_LICENSE("GPL");
--- 
-2.53.0
-

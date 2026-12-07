@@ -29,6 +29,3 @@ index 7d81198bc499..8805ea2e64b9 100644
  &pm8998_resin {
  	linux,code = <KEY_VOLUMEDOWN>;
  	status = "okay";
--- 
-2.53.0
-

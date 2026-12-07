@@ -47,6 +47,3 @@ index 64c4f24ea3dd..441fc92b9a4e 100644
    reset-gpios:
      description: Reset GPIO (active-low)
      maxItems: 1
--- 
-2.53.0
-

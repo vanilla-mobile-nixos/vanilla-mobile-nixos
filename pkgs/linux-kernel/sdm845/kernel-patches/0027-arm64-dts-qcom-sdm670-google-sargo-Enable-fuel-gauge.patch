@@ -31,6 +31,3 @@ index ed55646ca419..a8e0e85c42cd 100644
  &pm660_rradc {
  	status = "okay";
  };
--- 
-2.53.0
-

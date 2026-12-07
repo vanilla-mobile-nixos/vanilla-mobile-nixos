@@ -39,6 +39,3 @@ index 39e5ee7145f8..b7bfdcaee894 100644
  	u16	slot_width;
  	u16	slot_mask;
  	u32	data_align_type;
--- 
-2.53.0
-

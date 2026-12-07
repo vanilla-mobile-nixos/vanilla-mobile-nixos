@@ -33,6 +33,3 @@ index 156b2ddff0dc..ce53f5ddc4bd 100644
  		pm660_rradc: adc@4500 {
  			compatible = "qcom,pm660-rradc";
  			reg = <0x4500>;
--- 
-2.53.0
-

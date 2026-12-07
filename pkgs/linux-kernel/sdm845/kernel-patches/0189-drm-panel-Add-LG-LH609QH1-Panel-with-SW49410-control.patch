@@ -590,6 +590,3 @@ index 000000000000..6d58cde78c32
 +MODULE_AUTHOR("Amir Dahan <system64fumo@protonmail.com>");
 +MODULE_DESCRIPTION("DRM driver for LG LH609QH1 DSI Panel with SW49410 controller");
 +MODULE_LICENSE("GPL v2");
--- 
-2.53.0
-

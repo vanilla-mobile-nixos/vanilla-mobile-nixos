@@ -59,6 +59,3 @@ index b0034bdcde9b..21f6825d881f 100644
  		port {
  			rear_camera_ep: endpoint {
  				data-lanes = <1 2 3 4>;
--- 
-2.53.0
-

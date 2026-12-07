@@ -70,6 +70,3 @@ index 71d9b747ccfc..290511dd6943 100644
  static void stmfts_power_off(void *data)
  {
  	struct stmfts_data *sdata = data;
--- 
-2.53.0
-

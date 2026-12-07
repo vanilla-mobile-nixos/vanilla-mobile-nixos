@@ -344,6 +344,3 @@ index 000000000000..89bb5c11d5fa
 +MODULE_AUTHOR("Vasiliy Doylov <nekocwd@mainlining.org>");
 +MODULE_DESCRIPTION("Onsemi LC898217XC VCM driver");
 +MODULE_LICENSE("GPL");
--- 
-2.53.0
-

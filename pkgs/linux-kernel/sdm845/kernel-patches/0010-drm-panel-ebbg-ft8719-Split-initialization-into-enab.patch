@@ -72,6 +72,3 @@ index fb9f9f42be4f..22048501a9fb 100644
  	.unprepare = ebbg_ft8719_unprepare,
  	.get_modes = ebbg_ft8719_get_modes,
  };
--- 
-2.53.0
-
