@@ -230,6 +230,3 @@ index 000000000000..51f427896244
 +int q6mvm_start(struct q6voice_session *mvm, bool state);
 +
 +#endif /* _Q6_MVM_H */
--- 
-2.53.0
-

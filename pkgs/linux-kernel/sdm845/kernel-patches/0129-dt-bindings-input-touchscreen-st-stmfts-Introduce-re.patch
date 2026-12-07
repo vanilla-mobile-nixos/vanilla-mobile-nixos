@@ -26,6 +26,3 @@ index 12256ae7df90..64c4f24ea3dd 100644
  required:
    - compatible
    - reg
--- 
-2.53.0
-

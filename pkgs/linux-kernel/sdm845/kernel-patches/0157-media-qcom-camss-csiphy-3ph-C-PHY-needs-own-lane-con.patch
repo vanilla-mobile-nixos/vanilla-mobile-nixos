@@ -39,6 +39,3 @@ index d82a88dad74b..89bfe3710fc3 100644
  	switch (csiphy->camss->res->version) {
  	case CAMSS_845:
  		if (c->phy_cfg == V4L2_MBUS_CSI2_CPHY) {
--- 
-2.53.0
-

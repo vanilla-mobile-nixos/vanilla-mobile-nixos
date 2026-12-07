@@ -317,6 +317,3 @@ index 000000000000..479b9d7016ee
 +MODULE_AUTHOR("Noi <miha5424@gmail.com>");
 +MODULE_DESCRIPTION("DRM driver for samsung ea8076 fhd cmd dsi panel");
 +MODULE_LICENSE("GPL");
--- 
-2.53.0
-

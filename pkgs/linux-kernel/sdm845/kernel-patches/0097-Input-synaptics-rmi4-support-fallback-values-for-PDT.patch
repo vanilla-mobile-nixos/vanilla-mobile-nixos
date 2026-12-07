@@ -180,6 +180,3 @@ index ab7eea01ab42..4ba2cefac855 100644
  	struct rmi_device_platform_data_spi spi_data;
  
  	/* function handler pdata */
--- 
-2.53.0
-

@@ -30,6 +30,3 @@ index 57a25a06f6af..377ff8343f0d 100644
  ROHM MULTIFUNCTION BD9571MWV-M PMIC DEVICE DRIVERS
  M:	Marek Vasut <marek.vasut+renesas@gmail.com>
  L:	linux-kernel@vger.kernel.org
--- 
-2.53.0
-

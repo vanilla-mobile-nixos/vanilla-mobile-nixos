@@ -231,6 +231,3 @@ index e5cd82f77b55..7006071f45a0 100644
  			q6dsp_audio_fe_dais[i].ops = cfg->q6i2s_ops;
  			break;
  		case PRIMARY_TDM_RX_0 ... QUINARY_TDM_TX_7:
--- 
-2.53.0
-

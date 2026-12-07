@@ -102,6 +102,3 @@ index 000000000000..1b30eea9851e
 +struct q6voice_session;
 +
 +#endif /* _Q6_CVS_H */
--- 
-2.53.0
-

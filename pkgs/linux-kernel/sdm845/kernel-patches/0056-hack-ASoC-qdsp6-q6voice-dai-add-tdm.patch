@@ -847,6 +847,3 @@ index 7bdc3855849c..9f992190c0dc 100644
  	{ "INT0_MI2S_RX",		NULL,		"INT0_MI2S_RX Voice Mixer" },
  	{ "INT1_MI2S_RX",		NULL,		"INT1_MI2S_RX Voice Mixer" },
  	{ "INT2_MI2S_RX",		NULL,		"INT2_MI2S_RX Voice Mixer" },
--- 
-2.53.0
-

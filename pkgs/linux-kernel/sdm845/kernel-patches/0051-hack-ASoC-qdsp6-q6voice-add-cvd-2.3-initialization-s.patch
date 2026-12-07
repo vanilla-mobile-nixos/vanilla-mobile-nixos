@@ -143,6 +143,3 @@ index 12f9294f127f..8ddc7ecfa842 100644
  int q6voice_start(struct q6voice *v, enum q6voice_path_type path, bool capture);
  int q6voice_stop(struct q6voice *v, enum q6voice_path_type path, bool capture);
  
--- 
-2.53.0
-

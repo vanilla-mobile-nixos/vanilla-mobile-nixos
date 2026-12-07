@@ -58,6 +58,3 @@ index 0fd5e4bb33ca..113ea6671c29 100644
  		pins = "gpio125";
  		function = "gpio";
  		drive-strength = <2>;
--- 
-2.53.0
-

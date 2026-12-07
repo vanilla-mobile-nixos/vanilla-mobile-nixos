@@ -57,6 +57,3 @@ index d446a87d4a9d..78de88113b7e 100644
  	/* Initialise charger state */
  	schedule_delayed_work(&chip->status_change_work, 0);
  
--- 
-2.53.0
-

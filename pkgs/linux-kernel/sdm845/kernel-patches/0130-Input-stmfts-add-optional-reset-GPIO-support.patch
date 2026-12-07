@@ -76,6 +76,3 @@ index b61a19e95429..1e6d9a287cd0 100644
  	sdata->input = devm_input_allocate_device(dev);
  	if (!sdata->input)
  		return -ENOMEM;
--- 
-2.53.0
-

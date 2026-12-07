@@ -27,6 +27,3 @@ index f8ed28e95e76..71816a9f33b4 100644
 -	/* Disable for now so simple-framebuffer continues working */
 -	status = "disabled";
 -};
--- 
-2.53.0
-
