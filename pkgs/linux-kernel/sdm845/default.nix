@@ -23,6 +23,7 @@
 {
   lib,
   fetchurl,
+  fetchpatch,
   buildLinux,
   kernelPatches,
   stdenv,
@@ -43,11 +44,6 @@ let
       isLTS = false;
       modDirVersion = lib.versions.pad 3 version;
       extraMeta.branch = "7.1";
-
-      kernelPatches = [
-        kernelPatches.bridge_stp_helper
-        kernelPatches.request_key_helper
-      ];
     };
   version = "${kernel.version}-sdm845";
 in
@@ -61,14 +57,29 @@ kernel.override {
     };
   };
 
-  kernelPatches = (import ./kernel-patches) ++ [
-    {
-      # Some sort of ordering issue with parts of structuredExtraConfig.
-      # <https://git.pavluk.org/chayleaf/dotfiles/src/branch/master/system/hardware/oneplus-enchilada/config_fixes_611.patch>.
-      name = "config-fixes";
-      patch = ./config_fixes.patch;
-    }
-  ];
+  kernelPatches =
+    with kernelPatches;
+    [
+      bridge_stp_helper
+      request_key_helper
+      {
+        name = "tools-add-128-bit-integer-types-for-aarch64";
+        patch = fetchpatch {
+          name = "tools-add-128-bit-integer-types-for-aarch64.patch";
+          url = "https://github.com/torvalds/linux/commit/10a47fb67340bca274276faf855d7d460afd9a7a.patch";
+          hash = "sha256-w6ZnvodW2kS3bqtZVvVN5qDt1Zc7fJvnywki3MBsER0=";
+        };
+      }
+    ]
+    ++ (import ./kernel-patches)
+    ++ [
+      {
+        # Some sort of ordering issue with parts of structuredExtraConfig.
+        # <https://git.pavluk.org/chayleaf/dotfiles/src/branch/master/system/hardware/oneplus-enchilada/config_fixes_611.patch>.
+        name = "config-fixes";
+        patch = ./config_fixes.patch;
+      }
+    ];
 
   # Remove some mostly raspberry pi specific stuff.
   # See <https://github.com/NixOS/nixpkgs/blob/master/lib/systems/platforms.nix>
