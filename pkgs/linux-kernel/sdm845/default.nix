@@ -25,10 +25,10 @@
   fetchurl,
   fetchpatch,
   buildLinux,
-  kernelPatches,
+  pkgs,
   stdenv,
   ...
-}:
+}@args:
 let
   # SDM845 isn't updated past Linux 7.1 yet.
   kernel =
@@ -50,7 +50,7 @@ in
 kernel.override {
   argsOverride = {
     inherit version;
-    modDirVersion = kernel.modDirVersion;
+    inherit (kernel) modDirVersion;
     extraMeta = {
       maintainers = with lib.maintainers; [ junestepp ];
       platforms = [ "aarch64-linux" ];
@@ -58,7 +58,7 @@ kernel.override {
   };
 
   kernelPatches =
-    with kernelPatches;
+    with pkgs.kernelPatches;
     [
       bridge_stp_helper
       request_key_helper
@@ -72,6 +72,7 @@ kernel.override {
       }
     ]
     ++ (import ./kernel-patches)
+    ++ (args.kernelPatches or [ ])
     ++ [
       {
         # Some sort of ordering issue with parts of structuredExtraConfig.
