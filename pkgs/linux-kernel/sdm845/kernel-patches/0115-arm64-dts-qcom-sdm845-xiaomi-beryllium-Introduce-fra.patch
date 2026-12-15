@@ -39,6 +39,3 @@ index e7b4360347d7..50093a9b6397 100644
  	gpio-keys {
  		compatible = "gpio-keys";
  		autorepeat;
--- 
-2.53.0
-

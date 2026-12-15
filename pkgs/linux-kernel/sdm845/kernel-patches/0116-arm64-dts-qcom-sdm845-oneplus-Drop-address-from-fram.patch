@@ -26,6 +26,3 @@ index 3cc4bb8996ee..5725e69d5efa 100644
  			compatible = "simple-framebuffer";
  			memory-region = <&cont_splash_mem>;
  
--- 
-2.53.0
-

@@ -73,6 +73,3 @@ index 45bb26d010da..149af7f7c983 100644
  			temp_ei = temp_ei + 1;
  			buf_dst = out_c_struct + temp_ei->offset;
  			tlv_len -= data_len_sz;
--- 
-2.53.0
-

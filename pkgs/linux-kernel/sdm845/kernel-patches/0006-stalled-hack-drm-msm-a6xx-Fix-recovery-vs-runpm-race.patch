@@ -52,6 +52,3 @@ index d5aba072f44c..907ca293a85a 100644
  
  	gpu->active_submits = active_submits;
  	mutex_unlock(&gpu->active_lock);
--- 
-2.53.0
-

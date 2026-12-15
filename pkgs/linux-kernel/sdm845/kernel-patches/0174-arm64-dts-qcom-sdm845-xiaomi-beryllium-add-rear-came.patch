@@ -48,6 +48,3 @@ index d89a66d70f61..4c813a1dc2a5 100644
  	camera@10 {
  		compatible = "sony,imx363";
  		reg = <0x10>;
--- 
-2.53.0
-

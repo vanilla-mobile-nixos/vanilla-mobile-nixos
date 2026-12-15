@@ -27,6 +27,3 @@ index 20bd41278e0a..7f6ed0942f9d 100644
  &qup_spi5_default {
  	drive-strength = <6>;
  	bias-disable;
--- 
-2.53.0
-

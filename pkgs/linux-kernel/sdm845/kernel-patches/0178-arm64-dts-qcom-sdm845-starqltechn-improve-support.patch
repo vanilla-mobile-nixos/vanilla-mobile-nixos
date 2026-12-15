@@ -242,6 +242,3 @@ index e70449785340..6b7936f1cc6d 100644
  		function = "gpio";
  		drive-strength = <2>;
  		bias-disable;
--- 
-2.53.0
-

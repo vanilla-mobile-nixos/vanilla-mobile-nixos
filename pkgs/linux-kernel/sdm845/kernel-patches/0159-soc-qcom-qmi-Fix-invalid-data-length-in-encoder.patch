@@ -88,6 +88,3 @@ index 28ce6f130b6a..45bb26d010da 100644
  			UPDATE_ENCODE_VARIABLES(temp_ei, buf_dst,
  						encoded_bytes, tlv_len,
  						encode_tlv, rc);
--- 
-2.53.0
-

@@ -206,6 +206,3 @@ index 000000000000..84681a97c940
 +MODULE_AUTHOR("Stephan Gerhold <stephan@gerhold.net>");
 +MODULE_DESCRIPTION("Q6Voice DAI driver");
 +MODULE_LICENSE("GPL");
--- 
-2.53.0
-

@@ -617,6 +617,3 @@ index 000000000000..8ce068689810
 +MODULE_AUTHOR("Sumit Semwal <sumit.semwal@linaro.org>");
 +MODULE_DESCRIPTION("NOVATEK NT35596s based MIPI-DSI LCD panel driver");
 +MODULE_LICENSE("GPL");
--- 
-2.53.0
-

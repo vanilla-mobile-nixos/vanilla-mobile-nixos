@@ -70,6 +70,3 @@ index 6b7936f1cc6d..8729be6b461d 100644
  
  	i2c18_sda_state: i2c18-sda-state {
  		pins = "gpio62";
--- 
-2.53.0
-

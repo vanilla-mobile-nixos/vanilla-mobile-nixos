@@ -192,6 +192,3 @@ index 6b8eafb2717a..f5087c2c0545 100644
  };
  
  static unsigned int q6voice_reg_read(struct snd_soc_component *component,
--- 
-2.53.0
-

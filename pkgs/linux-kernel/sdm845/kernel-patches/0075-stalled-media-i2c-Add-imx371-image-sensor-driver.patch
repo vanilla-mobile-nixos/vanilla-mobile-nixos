@@ -1475,6 +1475,3 @@ index 000000000000..c2a6ce243c2b
 +MODULE_AUTHOR("Chen, Jason");
 +MODULE_DESCRIPTION("Sony IMX371 sensor driver");
 +MODULE_LICENSE("GPL");
--- 
-2.53.0
-

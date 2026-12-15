@@ -1,6 +1,6 @@
 # How to update:
 # - Have a local copy of <https://gitlab.com/sdm845-mainline/linux.git>.
-# - Vendor the patches using `./update-kernel-patches.sh`. Using Git forge
+# - Vendor the patches using `../update-kernel-patches.sh`. Using Git forge
 #   compare APIs aren't reliable for this.
 # - Update the base NixOS kernel version that is being overridden.
 # - Check for changes to `sdm845.config` and `misc.config`. Ex: `git diff sdm845-6.11 sdm845-6.14-rc5 -- arch/arm64/configs/sdm845.config`
