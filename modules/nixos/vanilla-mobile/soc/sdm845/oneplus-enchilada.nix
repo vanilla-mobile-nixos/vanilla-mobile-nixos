@@ -14,15 +14,15 @@ in
 
   config = lib.mkIf cfg.enable {
     warnings =
-      if !config.boot.loader.systemd-boot.enable then
-        [
-          ''
-            systemd-boot is disabled. oneplus-enchilada has currently only
-            been configured for systemd-boot.
-          ''
-        ]
-      else
-        [ ];
+      let
+        inherit (config.boot) loader;
+        tested =
+          loader.systemd-boot.enable || (loader.limine.enable && loader.limine.efiInstallAsRemovable);
+      in
+      lib.optional (!tested) ''
+        oneplus-enchilada has only been tested with systemd-boot, or Limine
+        with efiInstallAsRemovable.
+      '';
 
     vanilla-mobile = {
       deviceInfo = {
