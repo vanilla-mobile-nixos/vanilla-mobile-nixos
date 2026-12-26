@@ -33,6 +33,3 @@ index 7d672dc9389a..1d4cf7a8e4d7 100644
  	};
  
  	pmi8998_lsid1: pmic@3 {
--- 
-2.53.0
-

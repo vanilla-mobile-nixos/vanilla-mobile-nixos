@@ -70,6 +70,3 @@ index 00b87fd9afbd..ea0c8cf3cd80 100644
  
  	lncfg->data = devm_kcalloc(dev,
  				   lncfg->num_data, sizeof(*lncfg->data),
--- 
-2.53.0
-

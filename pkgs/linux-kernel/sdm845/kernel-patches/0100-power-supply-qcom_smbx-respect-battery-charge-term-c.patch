@@ -35,6 +35,3 @@ index bf2e2ccc454a..d446a87d4a9d 100644
  
  	rc = devm_delayed_work_autocancel(chip->dev, &chip->status_change_work,
  					  smb_status_change_work);
--- 
-2.53.0
-

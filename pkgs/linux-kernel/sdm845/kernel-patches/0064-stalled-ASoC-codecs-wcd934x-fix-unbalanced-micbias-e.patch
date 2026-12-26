@@ -123,6 +123,3 @@ index bb0c8478a8eb..35f74213a31f 100644
  
  	if (mbhc_cb->compute_impedance)
  		mbhc->impedance_detect = impedance_det_en;
--- 
-2.53.0
-

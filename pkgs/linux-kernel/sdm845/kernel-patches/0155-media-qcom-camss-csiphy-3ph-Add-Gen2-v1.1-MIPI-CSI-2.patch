@@ -114,6 +114,3 @@ index 9e8470358515..f81947251182 100644
  			regs->lane_regs = &lane_regs_sdm845[0];
  			regs->lane_array_size = ARRAY_SIZE(lane_regs_sdm845);
  		}
--- 
-2.53.0
-

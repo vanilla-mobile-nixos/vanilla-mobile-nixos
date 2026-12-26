@@ -30,6 +30,3 @@ index 01e753382440..e5e3e6351269 100644
  &pmi8998_haptics {
  	qcom,wave-play-rate-us = <4878>;
  
--- 
-2.53.0
-

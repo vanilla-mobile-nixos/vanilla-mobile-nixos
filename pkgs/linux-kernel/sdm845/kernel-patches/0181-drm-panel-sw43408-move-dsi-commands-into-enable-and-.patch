@@ -104,6 +104,3 @@ index 293826c5006b..43f0c9f1b7fd 100644
  	.unprepare = sw43408_unprepare,
  	.prepare = sw43408_prepare,
  	.get_modes = sw43408_get_modes,
--- 
-2.53.0
-

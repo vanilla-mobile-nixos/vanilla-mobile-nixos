@@ -99,6 +99,3 @@ index 000000000000..58da7addcc12
 +        monitored-battery = <&battery>;
 +      };
 +    };
--- 
-2.53.0
-

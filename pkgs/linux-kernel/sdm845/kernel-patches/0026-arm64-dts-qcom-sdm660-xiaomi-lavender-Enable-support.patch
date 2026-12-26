@@ -55,6 +55,3 @@ index a9926ad6c6f9..cb89b88d887d 100644
  &pon_pwrkey {
  	status = "okay";
  };
--- 
-2.53.0
-

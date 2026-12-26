@@ -28,6 +28,3 @@ index b67636b28c35..acec25f8d113 100644
 +CLANG_FLAGS	+= -Wno-unused-command-line-argument
  KBUILD_CPPFLAGS	+= $(CLANG_FLAGS)
  export CLANG_FLAGS
--- 
-2.53.0
-

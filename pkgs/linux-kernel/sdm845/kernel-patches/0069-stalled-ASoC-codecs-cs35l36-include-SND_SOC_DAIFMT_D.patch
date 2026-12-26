@@ -23,6 +23,3 @@ index 93818d7ec1a7..0218f7f964df 100644
  		asp_fmt = 0;
  		break;
  	case SND_SOC_DAIFMT_I2S:
--- 
-2.53.0
-

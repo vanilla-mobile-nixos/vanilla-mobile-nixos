@@ -46,6 +46,3 @@ index 000000000000..3c6552bd2c56
 +#define VOICEMMODE1	1
 +
 +#endif /* __DT_BINDINGS_Q6_VOICE_H__ */
--- 
-2.53.0
-

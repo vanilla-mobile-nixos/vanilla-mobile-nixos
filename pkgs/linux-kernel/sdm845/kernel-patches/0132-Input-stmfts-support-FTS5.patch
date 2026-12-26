@@ -713,6 +713,3 @@ index 1e6d9a287cd0..e613299e3755 100644
 +MODULE_AUTHOR("Petr Hodina <petr.hodina@protonmail.com>");
  MODULE_DESCRIPTION("STMicroelectronics FTS Touch Screen");
  MODULE_LICENSE("GPL");
--- 
-2.53.0
-

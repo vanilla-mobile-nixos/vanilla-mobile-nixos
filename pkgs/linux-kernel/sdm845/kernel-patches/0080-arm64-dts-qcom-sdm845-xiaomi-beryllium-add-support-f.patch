@@ -165,6 +165,3 @@ index d01545a89ad9..4950e7c645c7 100644
  	sdc2_default_state: sdc2-default-state {
  		clk-pins {
  			pins = "sdc2_clk";
--- 
-2.53.0
-

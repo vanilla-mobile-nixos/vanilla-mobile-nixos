@@ -747,6 +747,3 @@ index 000000000000..4bad6223525d
 +MODULE_AUTHOR("Yassine Oudjana <y.oudjana@protonmail.com>");
 +MODULE_DESCRIPTION("Qualcomm PMI8998 Fuel Gauge Driver");
 +MODULE_LICENSE("GPL");
--- 
-2.53.0
-

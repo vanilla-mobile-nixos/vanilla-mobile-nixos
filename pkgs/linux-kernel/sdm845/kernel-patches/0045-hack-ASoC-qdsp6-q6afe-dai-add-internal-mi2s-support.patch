@@ -89,6 +89,3 @@ index a0d21034a626..34ec3bd3ea8c 100644
  			priv = &data->priv[id];
  			ret = of_property_read_variable_u32_array(node,
  							"qcom,sd-lines",
--- 
-2.53.0
-

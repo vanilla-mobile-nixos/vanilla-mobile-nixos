@@ -140,6 +140,3 @@ index 000000000000..473b819542f1
 +
 +          echo "yamllint output:"
 +          cat out.txt
--- 
-2.53.0
-

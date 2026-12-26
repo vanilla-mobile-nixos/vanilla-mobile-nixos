@@ -592,6 +592,3 @@ index 000000000000..5bf6293cda00
 +MODULE_AUTHOR("Paul Sajna <hello@paulsajna.com>");
 +MODULE_DESCRIPTION("LGE / SiliconWorks SW49410 touchscreen driver for SPI");
 +MODULE_LICENSE("Dual MIT/GPL");
--- 
-2.53.0
-

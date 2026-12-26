@@ -104,6 +104,3 @@ index 8ddc7ecfa842..d24625c668ac 100644
 +			  bool capture, u32 topo);
 +
  #endif /* _Q6_VOICE_H */
--- 
-2.53.0
-
