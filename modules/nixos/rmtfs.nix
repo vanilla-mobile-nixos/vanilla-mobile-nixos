@@ -16,7 +16,13 @@ in
 
   config = lib.mkIf cfg.enable {
     systemd.packages = [ cfg.package ];
-    systemd.services.rmtfs.wantedBy = [ "multi-user.target" ];
+    systemd.services.rmtfs = {
+      before = [
+        "iwd.service"
+        "systemd-networkd.service"
+      ];
+      wantedBy = [ "multi-user.target" ];
+    };
 
     # I'm not sure what uses this, but PostMarketOS includes it.
     services.udev.extraRules = ''
