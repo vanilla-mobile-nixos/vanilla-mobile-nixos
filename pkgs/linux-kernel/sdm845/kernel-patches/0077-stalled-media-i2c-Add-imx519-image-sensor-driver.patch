@@ -2109,6 +2109,3 @@ index 000000000000..4834d687a4b3
 +MODULE_AUTHOR("Lee Jackson <info@arducam.com>");
 +MODULE_DESCRIPTION("Sony IMX519 sensor driver");
 +MODULE_LICENSE("GPL");
--- 
-2.53.0
-

@@ -177,6 +177,3 @@ index 84681a97c940..d3d7b003ba8b 100644
  
  	/* Needs to probe after q6afe */
  	.probe_order = SND_SOC_COMP_ORDER_LATE,
--- 
-2.53.0
-

@@ -1038,6 +1038,3 @@ index 000000000000..1d453a4a6174
 +MODULE_DESCRIPTION("spmi haptics driver using ff-memless framework");
 +MODULE_LICENSE("GPL");
 +MODULE_AUTHOR("Casey Connolly <casey@connolly.tech>");
--- 
-2.53.0
-

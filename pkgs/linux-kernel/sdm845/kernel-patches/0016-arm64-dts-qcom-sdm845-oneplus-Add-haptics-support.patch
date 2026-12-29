@@ -29,6 +29,3 @@ index 6b7378cf4d49..fca0ea281751 100644
  &q6afedai {
  	dai@22 {
  		reg = <QUATERNARY_MI2S_RX>;
--- 
-2.53.0
-

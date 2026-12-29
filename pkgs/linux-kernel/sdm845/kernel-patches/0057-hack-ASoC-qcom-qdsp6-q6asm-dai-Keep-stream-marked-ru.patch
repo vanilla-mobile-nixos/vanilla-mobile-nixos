@@ -27,6 +27,3 @@ index 4f8f7db6c3d3..28e4a842fe90 100644
  		ret = q6asm_cmd_nowait(prtd->audio_client, prtd->stream_id,
  				       CMD_EOS);
  		break;
--- 
-2.53.0
-

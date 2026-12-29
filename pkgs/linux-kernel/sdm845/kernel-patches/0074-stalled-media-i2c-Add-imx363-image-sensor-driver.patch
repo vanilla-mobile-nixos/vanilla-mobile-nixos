@@ -1565,6 +1565,3 @@ index 000000000000..d6adea64d512
 +MODULE_AUTHOR("Chen, Jason");
 +MODULE_DESCRIPTION("Sony IMX363 sensor driver");
 +MODULE_LICENSE("GPL");
--- 
-2.53.0
-

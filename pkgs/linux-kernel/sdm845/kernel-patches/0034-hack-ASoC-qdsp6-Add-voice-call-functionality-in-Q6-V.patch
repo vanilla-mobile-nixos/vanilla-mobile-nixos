@@ -336,6 +336,3 @@ index 000000000000..38f9fe38e628
 +int q6voice_stop(struct q6voice *v, enum q6voice_path_type path, bool capture);
 +
 +#endif /* _Q6_VOICE_H */
--- 
-2.53.0
-

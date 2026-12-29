@@ -92,6 +92,3 @@ index ca8ddf929ef4..39efc752c588 100644
  	.dapm_widgets = q6voice_dapm_widgets,
  	.num_dapm_widgets = ARRAY_SIZE(q6voice_dapm_widgets),
  	.dapm_routes = q6voice_dapm_routes,
--- 
-2.53.0
-

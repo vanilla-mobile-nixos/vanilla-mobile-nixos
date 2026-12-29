@@ -136,6 +136,3 @@ index dba6ca8a7c4b..9eae07cb7e91 100644
  	volume_up_gpio: pm8998-gpio6-state {
  		pinconf {
  			pins = "gpio6";
--- 
-2.53.0
-

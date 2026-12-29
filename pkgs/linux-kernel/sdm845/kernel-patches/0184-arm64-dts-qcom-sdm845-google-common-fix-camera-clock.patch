@@ -35,6 +35,3 @@ index 172dad46c51e..c7dae34aa826 100644
  
  		reset-gpios = <&tlmm 9 GPIO_ACTIVE_LOW>;
  
--- 
-2.53.0
-

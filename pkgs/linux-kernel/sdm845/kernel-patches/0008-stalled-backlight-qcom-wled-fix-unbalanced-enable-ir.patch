@@ -92,6 +92,3 @@ index 8054e4787725..14719e5c76f2 100644
  }
  
  static const struct of_device_id wled_match_table[] = {
--- 
-2.53.0
-

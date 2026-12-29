@@ -26,6 +26,3 @@ index 1298485c4214..950bbcc3bf91 100644
 +	qcom,snoc-host-cap-skip-quirk;
  };
  
--- 
-2.53.0
-

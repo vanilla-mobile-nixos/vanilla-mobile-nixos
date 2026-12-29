@@ -247,6 +247,3 @@ index 78e43f6d7502..468b30497746 100644
  	},
  	.pwrsts = PWRSTS_OFF_ON,
  	.flags = HW_CTRL | POLL_CFG_GDSCR,
--- 
-2.53.0
-

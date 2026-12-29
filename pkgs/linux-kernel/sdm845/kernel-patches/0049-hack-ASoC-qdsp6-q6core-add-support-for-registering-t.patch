@@ -212,6 +212,3 @@ index 48825756a7ab..051149da43d8 100644
  }
  
  static void q6core_exit(struct apr_device *adev)
--- 
-2.53.0
-

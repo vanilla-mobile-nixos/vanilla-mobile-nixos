@@ -57,6 +57,3 @@ index 7bc3ba897901..0297e5d3e9af 100644
  	DEFINE_IMAGE_LE64(_kernel_flags_le, __HEAD_FLAGS);
  
  #endif /* __ARM64_KERNEL_IMAGE_H */
--- 
-2.53.0
-

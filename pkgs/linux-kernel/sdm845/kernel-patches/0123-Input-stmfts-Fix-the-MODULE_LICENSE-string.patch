@@ -26,6 +26,3 @@ index 8af87d0b6eb6..def6bd0c8e05 100644
  MODULE_DESCRIPTION("STMicroelectronics FTS Touch Screen");
 -MODULE_LICENSE("GPL v2");
 +MODULE_LICENSE("GPL");
--- 
-2.53.0
-

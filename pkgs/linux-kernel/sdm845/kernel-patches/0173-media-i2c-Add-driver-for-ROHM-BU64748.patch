@@ -353,6 +353,3 @@ index 000000000000..182f84af571b
 +MODULE_AUTHOR("Joel Selvaraj <foss@joelselvaraj.com>");
 +MODULE_DESCRIPTION("ROHM BU64748 VCM driver");
 +MODULE_LICENSE("GPL");
--- 
-2.53.0
-

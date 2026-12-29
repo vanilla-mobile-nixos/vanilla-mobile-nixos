@@ -185,6 +185,3 @@ index 000000000000..14a7e7d1471e
 +#define HAP_AUTO_RES_ZXD_EOP	4
 +
 +#endif /* _DT_BINDINGS_QCOM_PMIC_SPMI_HAPTICS_ */
--- 
-2.53.0
-

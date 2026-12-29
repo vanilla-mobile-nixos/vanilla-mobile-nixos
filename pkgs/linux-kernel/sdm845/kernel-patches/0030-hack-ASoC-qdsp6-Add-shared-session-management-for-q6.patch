@@ -396,6 +396,3 @@ index 000000000000..5b47ce3ced6f
 +void q6voice_session_release(struct q6voice_session *s);
 +
 +#endif /* _Q6_VOICE_COMMON_H */
--- 
-2.53.0
-

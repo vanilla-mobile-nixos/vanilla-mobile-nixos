@@ -112,6 +112,3 @@ index 38f9fe38e628..e2f1e43a0360 100644
 +		      bool capture, int index);
 +
  #endif /* _Q6_VOICE_H */
--- 
-2.53.0
-

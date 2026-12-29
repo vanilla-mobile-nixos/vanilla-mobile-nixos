@@ -80,6 +80,3 @@ index 3057d7bd52fe..a75c13bf8a3d 100644
  	sde_dsi_active: sde-dsi-active-state {
  		pins = "gpio6", "gpio11";
  		function = "gpio";
--- 
-2.53.0
-

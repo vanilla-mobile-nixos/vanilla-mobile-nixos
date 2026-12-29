@@ -52,6 +52,3 @@ index 401a4ece0c97..cb1d3008bbeb 100644
  		channel->rpdev = rpdev;
  	}
  
--- 
-2.53.0
-

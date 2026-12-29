@@ -67,6 +67,3 @@ index 50093a9b6397..bdcefb2aef91 100644
  &ufs_mem_hc {
  	status = "okay";
  
--- 
-2.53.0
-

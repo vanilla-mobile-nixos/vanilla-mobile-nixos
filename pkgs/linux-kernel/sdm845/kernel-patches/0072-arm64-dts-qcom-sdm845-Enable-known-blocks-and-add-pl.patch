@@ -61,6 +61,3 @@ index 82f4d71b7424..ad165b19b5cd 100644
  &i2c10 {
  	status = "okay";
  	clock-frequency = <100000>;
--- 
-2.53.0
-

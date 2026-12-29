@@ -128,6 +128,3 @@ index 7386226046fa..cfb953700f14 100644
  	Q6ROUTING_TX_DAPM_ROUTE("MultiMedia1 Mixer"),
  	Q6ROUTING_TX_DAPM_ROUTE("MultiMedia2 Mixer"),
  	Q6ROUTING_TX_DAPM_ROUTE("MultiMedia3 Mixer"),
--- 
-2.53.0
-

@@ -167,6 +167,3 @@ index d198171700e7..21cf2ce931c1 100644
  	void (*lanes_disable)(struct csiphy_device *csiphy,
  			      struct csiphy_config *cfg);
  	irqreturn_t (*isr)(int irq, void *dev);
--- 
-2.53.0
-

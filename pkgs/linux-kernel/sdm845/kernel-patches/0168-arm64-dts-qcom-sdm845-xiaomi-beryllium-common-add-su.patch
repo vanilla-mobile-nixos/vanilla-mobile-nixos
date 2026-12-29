@@ -74,6 +74,3 @@ index 3db7189b716c..d89a66d70f61 100644
  	slim-dai-link {
  		link-name = "SLIM Playback";
  		cpu {
--- 
-2.53.0
-

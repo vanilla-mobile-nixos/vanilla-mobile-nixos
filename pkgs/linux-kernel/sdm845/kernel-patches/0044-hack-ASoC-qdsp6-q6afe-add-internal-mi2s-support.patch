@@ -104,6 +104,3 @@ index 0b8c3ec1315c..39e5ee7145f8 100644
  
  #define MSM_AFE_PORT_TYPE_RX 0
  #define MSM_AFE_PORT_TYPE_TX 1
--- 
-2.53.0
-

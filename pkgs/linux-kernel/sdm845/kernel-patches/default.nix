@@ -1,3 +1,8 @@
+# Generated with:
+#   - Linux tag: v7.1-rc1
+#   - Linux ref: 848940c8eb6194e1d220c3cd1a9624c3d1612ebd
+#   - SoC ref: sdm845-7.1-rc1-r0
+#   - git version 2.56.1
 [
   {
     name = "0001-arm64-dts-qcom-sdm845-xiaomi-beryllium-Enable-ath10k";

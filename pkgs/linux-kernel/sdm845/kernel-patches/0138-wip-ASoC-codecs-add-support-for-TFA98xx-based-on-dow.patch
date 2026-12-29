@@ -34089,6 +34089,3 @@ index 000000000000..dd60b8785925
 +
 +enum Tfa98xx_Error tfaGetFwApiVersion(struct tfa_device *tfa, unsigned char *pFirmwareVersion);
 +#endif				/* TFA_SERVICE_H */
--- 
-2.53.0
-

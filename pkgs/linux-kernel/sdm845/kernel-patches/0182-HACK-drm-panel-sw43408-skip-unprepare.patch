@@ -23,6 +23,3 @@ index 43f0c9f1b7fd..8552efea6d35 100644
  	.prepare = sw43408_prepare,
  	.get_modes = sw43408_get_modes,
  };
--- 
-2.53.0
-

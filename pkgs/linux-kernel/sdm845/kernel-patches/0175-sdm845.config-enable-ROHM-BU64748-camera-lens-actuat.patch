@@ -23,6 +23,3 @@ index 2955f100a977..b9e7dfe5df48 100644
  
  # Samsung S9 SM-G9600(starqltechn)
  CONFIG_SND_SOC_MAX98512=y
--- 
-2.53.0
-

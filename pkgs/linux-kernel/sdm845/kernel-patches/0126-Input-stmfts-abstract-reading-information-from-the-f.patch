@@ -70,6 +70,3 @@ index ff884e04ad4c..71d9b747ccfc 100644
  	enable_irq(sdata->client->irq);
  
  	msleep(50);
--- 
-2.53.0
-

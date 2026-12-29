@@ -252,6 +252,3 @@ index 1a2a5d2d597e..052e8c65963c 100644
  int q6cvp_enable(struct q6voice_session *cvp, bool enable);
  
  #endif /* _Q6_CVP_H */
--- 
-2.53.0
-

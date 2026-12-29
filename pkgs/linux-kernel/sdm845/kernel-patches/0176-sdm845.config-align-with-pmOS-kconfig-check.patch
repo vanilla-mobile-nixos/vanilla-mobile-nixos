@@ -206,6 +206,3 @@ index b9e7dfe5df48..6588b9c40ef4 100644
  
  # pmOS wireguard kconfig
  CONFIG_WIREGUARD=m
--- 
-2.53.0
-

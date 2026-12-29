@@ -171,6 +171,3 @@ index 257fb379a644..db880ddc8a0b 100644
  &wifi {
  	status = "okay";
  
--- 
-2.53.0
-

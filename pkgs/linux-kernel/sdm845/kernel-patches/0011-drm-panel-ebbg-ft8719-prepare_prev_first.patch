@@ -25,6 +25,3 @@ index 22048501a9fb..87932af2183b 100644
  	ret = drm_panel_of_backlight(&ctx->panel);
  	if (ret)
  		return dev_err_probe(dev, ret, "Failed to get backlight\n");
--- 
-2.53.0
-
